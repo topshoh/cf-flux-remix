@@ -20,7 +20,7 @@ CF_ACCOUNT_LIST = '''[{
     "token": "cfat_NPOQJI6VaiRXsjxw5vURB8ScxdHiFmdYfPJDrSG12272315"
 }]'''
 API_KEY = "5544"
-CF_TRANSLATE_MODEL = "@cf/qwen/qwen1.5-14b-chat-awq"
+CF_TRANSLATE_MODEL = "@cf/meta/llama-3-8b-instruct"
 CF_IS_TRANSLATE = "true"
 USE_EXTERNAL_API = "false"
 EXTERNAL_API = ""
